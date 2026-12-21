@@ -14,4 +14,4 @@ Lets tackle this in two steps
 
 # This code only works for constant-growth stocks that pay a dividend
 
-Using function, i looped through and calculate price of multiple tickers
+Using function, i looped through and calculate price of multiple tickers. See the python code in this repository. 
